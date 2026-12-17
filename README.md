@@ -1,2 +1,1 @@
-# professional-portfolio
-Professional academic portfolio of Yohanis Asmr Admasu
+I am an Emergency and Critical Care Nursing Specialist with over 12 years of experience in clinical practice, leadership and patient care. I hold an MSc in Emergency and Critical Care Nursing. My interests include antimicrobial stewardship, infection prevention, critical care research and improving healthcare quality in Ethiopia.
